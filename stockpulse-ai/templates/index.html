@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>StockPulse AI</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>StockPulse AI</h1>
+
+<p>Real-Time Stocks • Crypto • AI Assistant</p>
+
+</header>
+
+
+
+<div class="container">
+
+
+<h2>Top Stocks</h2>
+<p id="updated"></p>
+<div id="stocks"></div>
+
+
+
+<h2>Crypto Market</h2>
+
+<div id="crypto"></div>
+
+
+
+<h2>Ask AI</h2>
+
+
+<div class="ai-box">
+
+<textarea id="question"
+placeholder="Ask about stocks or crypto...">
+</textarea>
+
+
+<button onclick="askAI()">
+Ask
+</button>
+
+
+<p id="answer"></p>
+
+
+</div>
+
+
+</div>
+
+
+<script src="/static/script.js"></script>
+
+
+</body>
+
+</html>
